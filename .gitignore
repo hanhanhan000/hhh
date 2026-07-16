@@ -13,3 +13,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Docker / Railway
+.dockerignore
