@@ -1,0 +1,335 @@
+/* 澶栧崠鐐归绯荤粺 鑷畾涔夋牱寮?*/
+body {
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background-color: #f5f6fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.footer {
+    margin-top: auto;
+    background: #fff;
+    padding: 1.5rem 0;
+    border-top: 1px solid #eee;
+}
+.card {
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: none;
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+.jumbotron {
+    padding: 3rem;
+    background: linear-gradient(135deg, #fff5f5 0%, #fff 100%);
+    border-radius: 15px;
+}
+.btn-danger {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+}
+.btn-danger:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+}
+.table-danger {
+    --bs-table-bg: #fce4e4;
+}
+.badge {
+    font-size: 0.85rem;
+}
+
+/* 椤甸潰鏍囬缇庡寲 */
+.page-header {
+    background: linear-gradient(135deg, #fff5f5, #fff);
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ffd6d6;
+}
+.page-header h4 {
+    margin: 0;
+    color: #333;
+}
+
+/* 琛ㄥ崟缇庡寲 */
+.form-control {
+    border-radius: 8px;
+    border: 1.5px solid #e0e0e0;
+    padding: 0.6rem 0.8rem;
+}
+.form-control:focus {
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.15);
+}
+
+/* 妯℃€佹缇庡寲 */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+}
+.modal-header {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    border-radius: 12px 12px 0 0;
+    padding: 1rem 1.25rem;
+}
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+.modal-footer {
+    border-top: 1px solid #f0f0f0;
+}
+.modal-dialog-centered {
+    display: flex;
+    align-items: center;
+    min-height: calc(100% - 3.5rem);
+}
+
+/* 琛ㄦ牸缇庡寲 */
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.table thead th {
+    border-bottom: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.table td {
+    vertical-align: middle;
+}
+
+/* 璁㈠崟鍗＄墖 */
+.order-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    margin-bottom: 1rem;
+    border: none;
+}
+.order-card .card-header {
+    background: #fafafa;
+    border-bottom: 1px solid #f0f0f0;
+    border-radius: 12px 12px 0 0;
+}
+
+/* 鎸夐挳缇庡寲 */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+.btn-outline-danger {
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+.btn-outline-danger:hover {
+    background: #e74c3c;
+    color: white;
+}
+.btn-outline-warning:hover {
+    color: white;
+}
+.btn-outline-success:hover {
+    color: white;
+}
+.btn-sm {
+    border-radius: 6px;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.82rem;
+}
+
+/* 瀵艰埅椤圭編鍖?*/
+.navbar .nav-link {
+    font-size: 0.92rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+.navbar .nav-link:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* ========== 鍗栧涓績涓撶敤鏍峰紡 ========== */
+
+/* Banner */
+.seller-banner {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 50%, #e67e22 100%);
+    padding: 2rem 0;
+    position: relative;
+    overflow: hidden;
+}
+.seller-banner::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+}
+.seller-avatar {
+    width: 60px;
+    height: 60px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-right: 1rem;
+    backdrop-filter: blur(10px);
+}
+
+/* 钀ヤ笟鐘舵€佸窘绔?*/
+.status-badge {
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+}
+.status-open {
+    background: rgba(46,204,113,0.2);
+    color: #2ecc71;
+    border: 1px solid rgba(46,204,113,0.3);
+}
+.status-closed {
+    background: rgba(149,165,166,0.2);
+    color: #bdc3c7;
+    border: 1px solid rgba(149,165,166,0.3);
+}
+
+/* 蹇嵎鎿嶄綔鍗＄墖 */
+.seller-card {
+    background: white;
+    border-radius: 16px !important;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.seller-card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 12px 30px rgba(231,76,60,0.15) !important;
+}
+.seller-card-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #fff5f5, #ffe0e0);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin: 0 auto 1rem;
+    transition: transform 0.3s;
+}
+.seller-card:hover .seller-card-icon {
+    transform: scale(1.1);
+}
+.seller-card .card-title {
+    color: #333;
+    font-weight: 600;
+}
+.seller-card a {
+    color: inherit;
+}
+
+/* 搴楅摵淇℃伅琛ㄦ牸 */
+.seller-info-table td {
+    padding: 0.6rem 0;
+    border: none !important;
+}
+.seller-info-table tr:not(:last-child) td {
+    border-bottom: 1px solid #f5f5f5 !important;
+}
+
+/* ========== 涔板涓績涓庨€氱敤 ========== */
+
+/* AI 鎺ㄨ崘鐩稿叧 */
+.ai-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+/* 闈㈠寘灞?*/
+.breadcrumb {
+    background: white;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+/* 买家中心顶部 Banner */
+.buyer-banner {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 50%, #e67e22 100%);
+    padding: 2rem 0;
+    position: relative;
+    overflow: hidden;
+}
+.buyer-banner::after {
+    content: "";
+    position: absolute;
+    top: -60%;
+    right: -5%;
+    width: 400px;
+    height: 400px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 50%;
+}
+
+/* 店铺卡片 */
+.shop-card {
+    border-radius: 16px !important;
+    border: none;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+.shop-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12) !important;
+}
+.shop-card .card-footer {
+    background: transparent;
+    padding: 0 1.25rem 1.25rem;
+}
+.shop-card .btn {
+    padding: 0.6rem;
+    font-weight: 600;
+}
+
+/* 订单页卡片 */
+.order-card-simple {
+    border-radius: 12px;
+    border: none;
+    transition: all 0.2s;
+}
+.order-card-simple:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* 功能入口卡片 */
+.menu-card {
+    border-radius: 12px;
+    border: none;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+.menu-card:hover {
+    background: #fafafa;
+    padding-left: 4px;
+}
+.menu-card .card-body {
+    padding: 1rem 1.25rem;
+}
