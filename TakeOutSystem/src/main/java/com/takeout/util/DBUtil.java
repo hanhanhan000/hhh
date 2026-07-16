@@ -1,4 +1,4 @@
-﻿package com.takeout.util;
+package com.takeout.util;
 
 import java.sql.*;
 
