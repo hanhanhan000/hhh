@@ -1,4 +1,4 @@
-﻿<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <!DOCTYPE html>
 <html lang="zh-CN">
@@ -17,7 +17,7 @@
             </button>
             <div class="collapse navbar-collapse" id="adminNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><span class="nav-link text-light">👤 </span></li>
+                    <li class="nav-item"><span class="nav-link text-light">👤 ${sessionScope.user.username}</span></li>
                     <li class="nav-item"><a class="nav-link px-3" href="../admin?action=dashboard">仪表盘</a></li>
                     <li class="nav-item"><a class="nav-link px-3" href="../admin?action=pendingSellers">待审核卖家</a></li>
                     <li class="nav-item"><a class="nav-link px-3" href="../admin?action=allSellers">所有卖家</a></li>
@@ -31,7 +31,7 @@
         <div class="row mb-4">
             <div class="col">
                 <h3>📊 管理仪表盘</h3>
-                <p class="text-muted">欢迎回来，管理员 </p>
+                <p class="text-muted">欢迎回来，管理员 ${sessionScope.user.username}</p>
             </div>
         </div>
 
@@ -41,7 +41,7 @@
                     <div class="card-body text-center py-5">
                         <div style="font-size:4rem;margin-bottom:1rem;">⏳</div>
                         <h5 class="fw-bold">待审核卖家</h5>
-                        <p class="display-4 fw-bold text-warning"></p>
+                        <p class="display-4 fw-bold text-warning">${pendingCount}</p>
                         <a href="../admin?action=pendingSellers" class="btn btn-dark">查看详情 →</a>
                     </div>
                 </div>

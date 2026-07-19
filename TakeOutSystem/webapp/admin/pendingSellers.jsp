@@ -1,4 +1,4 @@
-﻿<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <!DOCTYPE html>
 <html lang="zh-CN">
@@ -17,7 +17,7 @@
             </button>
             <div class="collapse navbar-collapse" id="adminNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><span class="nav-link text-light">👤 </span></li>
+                    <li class="nav-item"><span class="nav-link text-light">👤 ${sessionScope.user.username}</span></li>
                     <li class="nav-item"><a class="nav-link px-3" href="../admin?action=dashboard">仪表盘</a></li>
                     <li class="nav-item"><a class="nav-link px-3 active fw-bold text-warning" href="../admin?action=pendingSellers">待审核卖家</a></li>
                     <li class="nav-item"><a class="nav-link px-3" href="../admin?action=allSellers">所有卖家</a></li>
@@ -31,7 +31,7 @@
         <h4>⏳ 待审核卖家列表</h4>
         <p class="text-muted">以下卖家正在等待您的审批</p>
 
-        <c:if test="">
+        <c:if test="${empty sellerList}">
             <div class="text-center py-5">
                 <div style="font-size:4rem;opacity:0.3;margin-bottom:1rem;">✅</div>
                 <h5 class="text-muted">暂无待审核的卖家</h5>
@@ -39,7 +39,7 @@
             </div>
         </c:if>
 
-        <c:if test="">
+        <c:if test="${not empty sellerList}">
             <div class="table-responsive">
                 <table class="table table-hover align-middle">
                     <thead class="table-dark">
@@ -53,16 +53,16 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <c:forEach items="" var="seller">
+                        <c:forEach items="${sellerList}" var="seller">
                             <tr>
-                                <td></td>
-                                <td><strong></strong></td>
-                                <td></td>
-                                <td></td>
+                                <td>${seller.id}</td>
+                                <td><strong>${seller.username}</strong></td>
+                                <td>${seller.phone}</td>
+                                <td>${seller.createTime}</td>
                                 <td><span class="badge bg-warning text-dark">待审核</span></td>
                                 <td>
-                                    <a href="../admin?action=approve&id=" class="btn btn-success btn-sm me-1" onclick="return confirm('确认通过该卖家【】的入驻申请？')">✅ 通过</a>
-                                    <a href="../admin?action=reject&id=" class="btn btn-danger btn-sm" onclick="return confirm('确认拒绝该卖家【】的入驻申请？')">❌ 拒绝</a>
+                                    <a href="../admin?action=approve&id=${seller.id}" class="btn btn-success btn-sm me-1" onclick="return confirm('确认通过卖家【${seller.username}】的入驻申请？')">✅ 通过</a>
+                                    <a href="../admin?action=reject&id=${seller.id}" class="btn btn-danger btn-sm" onclick="return confirm('确认拒绝卖家【${seller.username}】的入驻申请？')">❌ 拒绝</a>
                                 </td>
                             </tr>
                         </c:forEach>
