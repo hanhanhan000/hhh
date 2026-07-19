@@ -40,9 +40,21 @@ public class UserRegServlet extends HttpServlet {
         user.setPhone(phone);
         user.setRole(role);
 
+        // 卖家注册需管理员审批，状态设为待审核(0)；买家直接通过(1)
+        if (role == 1) {
+            user.setStatus(0); // 待审核
+        } else {
+            user.setStatus(1); // 已通过
+        }
+
         int result = userDao.insert(user);
         if (result > 0) {
-            resp.sendRedirect("login.jsp?reg=ok");
+            if (role == 1) {
+                // 卖家注册成功，提示等待审核
+                resp.sendRedirect("login.jsp?reg=seller_pending");
+            } else {
+                resp.sendRedirect("login.jsp?reg=ok");
+            }
         } else {
             req.setAttribute("msg", "注册失败，请重试！");
             req.getRequestDispatcher("/register.jsp").forward(req, resp);

@@ -1,4 +1,4 @@
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+﻿<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -13,7 +13,7 @@
             <div class="col-md-5">
                 <div class="card shadow">
                     <div class="card-header bg-danger text-white text-center">
-                        <h4>📝 用户注册</h4>
+                        <h4>📑 用户注册</h4>
                     </div>
                     <div class="card-body p-4">
                         <% if (request.getAttribute("msg") != null) { %>
@@ -41,6 +41,9 @@
                                 <div class="form-check">
                                     <input class="form-check-input" type="radio" name="role" value="1">
                                     <label class="form-check-label">卖家（开店）</label>
+                                </div>
+                                <div class="alert alert-warning mt-2 mb-0 py-2 small">
+                                    ⚠️ 注册为卖家需要管理员审批通过后才能登录
                                 </div>
                             </div>
                             <button type="submit" class="btn btn-danger w-100">注册</button>
