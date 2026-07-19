@@ -11,16 +11,16 @@
 <body>
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="admin?action=dashboard">🔒 管理员系统</a>
+            <a class="navbar-brand fw-bold" href="../admin?action=dashboard">🔒 管理员系统</a>
             <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#adminNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="adminNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><span class="nav-link text-light">👤 </span></li>
-                    <li class="nav-item"><a class="nav-link px-3" href="admin?action=dashboard">仪表盘</a></li>
-                    <li class="nav-item"><a class="nav-link px-3" href="admin?action=pendingSellers">待审核卖家</a></li>
-                    <li class="nav-item"><a class="nav-link px-3 active fw-bold text-warning" href="admin?action=allSellers">所有卖家</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="../admin?action=dashboard">仪表盘</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="../admin?action=pendingSellers">待审核卖家</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 active fw-bold text-warning" href="../admin?action=allSellers">所有卖家</a></li>
                     <li class="nav-item"><a class="nav-link px-3" href="../logout">退出</a></li>
                 </ul>
             </div>
@@ -73,8 +73,8 @@
                                 </td>
                                 <td>
                                     <c:if test="">
-                                        <a href="admin?action=approve&id=" class="btn btn-success btn-sm me-1">✅ 通过</a>
-                                        <a href="admin?action=reject&id=" class="btn btn-danger btn-sm">❌ 拒绝</a>
+                                        <a href="../admin?action=approve&id=" class="btn btn-success btn-sm me-1">✅ 通过</a>
+                                        <a href="../admin?action=reject&id=" class="btn btn-danger btn-sm">❌ 拒绝</a>
                                     </c:if>
                                     <c:if test="">
                                         <span class="text-muted">已处理</span>
@@ -88,7 +88,7 @@
         </c:if>
 
         <div class="mt-3">
-            <a href="admin?action=dashboard" class="btn btn-outline-secondary">← 返回仪表盘</a>
+            <a href="../admin?action=dashboard" class="btn btn-outline-secondary">← 返回仪表盘</a>
         </div>
     </div>
 </body>
